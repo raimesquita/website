@@ -2,18 +2,18 @@
 layout: about
 title: sobre
 permalink: /
-subtitle: <a href='#'>Afiliações</a>. Endereço. Contatos. Lema. Etc.
+subtitle: Médico. Salvador, Bahia.
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: # coloque a foto em assets/img/ e escreva o nome do arquivo aqui
   image_circular: false # crops the image to make it circular
   more_info: >
     <p></p>
     <p></p>
     <p></p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -27,8 +27,12 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Escreva sua biografia aqui. Conte ao mundo sobre você. Coloque um link para o seu [subreddit](https://www.reddit.com) favorito. Você também pode incluir uma foto. O código já está pronto: basta dar à sua foto o nome `prof_pic.jpg` e colocá-la na pasta `img/`.
+Rai Almeida de Mesquita é médico, formado pela Universidad Central (UNICEN), na Bolívia, com diploma revalidado no Brasil pela Universidade Federal do Rio Grande do Norte (UFRN). Vive em Salvador, Bahia.
 
-Coloque seu endereço, caixa postal ou outras informações logo abaixo da foto. Você também pode desativar qualquer um desses elementos editando a propriedade `profile` no cabeçalho YAML do arquivo `_pages/about.md`. Edite `_bibliography/papers.bib` e o Jekyll gerará sua [página de publicações](/al-folio/publications/) automaticamente.
+Tem pós-graduação em Medicina Ocupacional, em Medicina de Família e Comunidade e em Urgência e Emergência e Atendimento Pré-Hospitalar, pela FACUMINAS (Brasil) e pela University of Chicago (EUA).
 
-Inclua também links para suas redes sociais. Este tema está configurado para usar os [ícones do Font Awesome](https://fontawesome.com/) e os [Academicons](https://jpswalsh.github.io/academicons/), como os que aparecem abaixo. Adicione seu Facebook, Twitter, LinkedIn, Google Scholar ou simplesmente desative todos eles.
+Em Cochabamba, na Bolívia, fez o internato e depois atuou como médico geral até janeiro de 2026, no Hospital México e em consultório, com atendimento em urgência e emergência.
+
+Em 2024, concluiu 52 cursos de atualização da UNA-SUS, em um total de 1.865 horas, com foco em atenção primária, saúde da pessoa idosa, doenças infecciosas e vigilância em saúde.
+
+Fala português, espanhol e inglês.
