@@ -1,32 +1,32 @@
 ---
 layout: post
-title: a post with typograms
+title: um post com typograms
 date: 2024-04-29 23:36:10
-description: this is what included typograms code could look like
-tags: formatting diagrams
-categories: sample-posts
+description: é assim que código typograms incluído pode ficar
+tags: formatação diagramas
+categories: exemplos
 typograms: true
 ---
 
-This is an example post with some [typograms](https://github.com/google/typograms/) code.
+Este é um post de exemplo com código [typograms](https://github.com/google/typograms/).
 
 ````markdown
 ```typograms
 +----+
-|    |---> My first diagram!
+|    |---> Meu primeiro diagrama!
 +----+
 ```
 ````
 
-Which generates:
+O que gera:
 
 ```typograms
 +----+
-|    |---> My first diagram!
+|    |---> Meu primeiro diagrama!
 +----+
 ```
 
-Another example:
+Outro exemplo:
 
 ````markdown
 ```typograms
@@ -36,18 +36,18 @@ Another example:
 |'----------------------'|
 | ______________________ |
 ||                      ||
-||   Welcome!           ||
+||   Bem-vindo!          ||
 ||                      ||
 ||                      ||
 ||  .----------------.  ||
-||  | username       |  ||
+||  | seu nome       |  ||
 ||  '----------------'  ||
 ||  .----------------.  ||
 ||  |"*******"       |  ||
 ||  '----------------'  ||
 ||                      ||
 ||  .----------------.  ||
-||  |   "Sign-up"    |  ||
+||  |   "Assinar"    |  ||
 ||  '----------------'  ||
 ||                      ||
 |+----------------------+|
@@ -55,7 +55,7 @@ Another example:
 ```
 ````
 
-which generates:
+o que gera:
 
 ```typograms
 .------------------------.
@@ -64,22 +64,22 @@ which generates:
 |'----------------------'|
 | ______________________ |
 ||                      ||
-||   Welcome!           ||
+||   Bem-vindo!          ||
 ||                      ||
 ||                      ||
 ||  .----------------.  ||
-||  | username       |  ||
+||  | seu nome       |  ||
 ||  '----------------'  ||
 ||  .----------------.  ||
 ||  |"*******"       |  ||
 ||  '----------------'  ||
 ||                      ||
 ||  .----------------.  ||
-||  |   "Sign-up"    |  ||
+||  |   "Assinar"    |  ||
 ||  '----------------'  ||
 ||                      ||
 |+----------------------+|
 .------------------------.
 ```
 
-For more examples, check out the [typograms documentation](https://google.github.io/typograms/#examples).
+Para mais exemplos, consulte a [documentação do typograms](https://google.github.io/typograms/#examples).

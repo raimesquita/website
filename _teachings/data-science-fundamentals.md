@@ -1,97 +1,97 @@
 ---
 layout: course
-title: Data Science Fundamentals
-description: This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.
-instructor: Prof. Data
+title: Fundamentos de Ciência de Dados
+description: Esta disciplina aborda os fundamentos da ciência de dados, incluindo coleta, limpeza, análise e visualização de dados. Os alunos desenvolverão habilidades práticas para trabalhar com conjuntos de dados reais.
+instructor: Prof. Dados
 year: 2024
-term: Spring
-location: Science Building, Room 202
-time: Mondays and Wednesdays, 2:00-3:30 PM
+term: Primavera
+location: Prédio de Ciências, Sala 202
+time: Segundas e quartas, 14h00-15h30
 course_id: data-science-fundamentals
 schedule:
   - week: 1
-    date: Feb 5
-    topic: Introduction to Data Science
-    description: Overview of the data science workflow and key concepts.
+    date: 5 fev.
+    topic: Introdução à Ciência de Dados
+    description: Visão geral do fluxo de trabalho da ciência de dados e dos conceitos principais.
     materials:
-      - name: Syllabus
+      - name: Ementa
         url: /assets/pdf/example_pdf.pdf
       - name: Slides
         url: /assets/pdf/example_pdf.pdf
 
   - week: 2
-    date: Feb 12
-    topic: Data Collection and APIs
-    description: Methods for collecting data through APIs, web scraping, and databases.
+    date: 12 fev.
+    topic: Coleta de Dados e APIs
+    description: Métodos de coleta de dados por meio de APIs, web scraping e bancos de dados.
     materials:
-      - name: Lecture Notes
+      - name: Notas de Aula
         url: /assets/pdf/example_pdf.pdf
-      - name: Assignment 1
+      - name: Trabalho 1
         url: /assets/pdf/example_pdf.pdf
 
   - week: 3
-    date: Feb 19
-    topic: Data Cleaning and Preprocessing
-    description: Techniques for handling missing values, outliers, and data transformation.
+    date: 19 fev.
+    topic: Limpeza e Pré-processamento de Dados
+    description: Técnicas para lidar com valores ausentes, outliers e transformação de dados.
     materials:
-      - name: Lecture Notes
+      - name: Notas de Aula
         url: /assets/pdf/example_pdf.pdf
-      - name: Coding Lab
+      - name: Laboratório de Programação
         url: https://github.com/
 
   - week: 4
-    date: Feb 26
-    topic: Exploratory Data Analysis
-    description: Descriptive statistics, visualization, and pattern discovery.
+    date: 26 fev.
+    topic: Análise Exploratória de Dados
+    description: Estatística descritiva, visualização e descoberta de padrões.
     materials:
-      - name: Lecture Notes
+      - name: Notas de Aula
         url: /assets/pdf/example_pdf.pdf
-      - name: Assignment 2
+      - name: Trabalho 2
         url: /assets/pdf/example_pdf.pdf
 
   - week: 5
-    date: Mar 4
-    topic: Statistical Analysis
-    description: Hypothesis testing, confidence intervals, and statistical inference.
+    date: 4 mar.
+    topic: Análise Estatística
+    description: Testes de hipóteses, intervalos de confiança e inferência estatística.
     materials:
-      - name: Lecture Notes
+      - name: Notas de Aula
         url: /assets/pdf/example_pdf.pdf
-      - name: Review Materials
+      - name: Material de Revisão
         url: /assets/pdf/example_pdf.pdf
 
   - week: 6
-    date: Mar 11
-    topic: Data Visualization
-    description: Principles and tools for effective data visualization.
+    date: 11 mar.
+    topic: Visualização de Dados
+    description: Princípios e ferramentas para uma visualização de dados eficaz.
     materials:
-      - name: Lecture Notes
+      - name: Notas de Aula
         url: /assets/pdf/example_pdf.pdf
-      - name: Assignment 3
+      - name: Trabalho 3
         url: /assets/pdf/example_pdf.pdf
 ---
 
-## Course Overview
+## Visão Geral da Disciplina
 
-This course provides a comprehensive introduction to data science principles and practices. Students will:
+Esta disciplina oferece uma introdução abrangente aos princípios e às práticas da ciência de dados. Os alunos irão:
 
-- Learn the end-to-end data science workflow
-- Gain practical experience with data manipulation tools
-- Develop skills in data visualization and communication
-- Apply statistical methods to derive insights from data
+- Aprender o fluxo de trabalho completo da ciência de dados
+- Adquirir experiência prática com ferramentas de manipulação de dados
+- Desenvolver habilidades de visualização e comunicação de dados
+- Aplicar métodos estatísticos para extrair insights dos dados
 
-## Prerequisites
+## Pré-requisitos
 
-- Basic programming knowledge (preferably in Python)
-- Introductory statistics
-- Comfort with basic algebra
+- Conhecimentos básicos de programação (de preferência em Python)
+- Estatística introdutória
+- Familiaridade com álgebra básica
 
-## Textbooks
+## Bibliografia
 
-- "Python for Data Analysis" by Wes McKinney
-- "Data Science from Scratch" by Joel Grus
+- "Python for Data Analysis", de Wes McKinney
+- "Data Science from Scratch", de Joel Grus
 
-## Grading
+## Avaliação
 
-- Assignments: 50%
-- Project: 40%
-- Participation: 10%
+- Trabalhos: 50%
+- Projeto: 40%
+- Participação: 10%

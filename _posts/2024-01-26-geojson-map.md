@@ -1,14 +1,14 @@
 ---
 layout: post
-title: a post with geojson
+title: um post com geojson
 date: 2024-01-26 17:57:00
-description: this is what included geojson code could look like
-tags: formatting charts maps
-categories: sample-posts
+description: é assim que código geojson incluído pode ficar
+tags: formatação gráficos mapas
+categories: exemplos
 map: true
 ---
 
-This is an example post with some [geojson](https://geojson.org/) code. The support is provided thanks to [Leaflet](https://leafletjs.com/). To create your own visualization, go to [geojson.io](https://geojson.io/).
+Este é um post de exemplo com código [geojson](https://geojson.org/), exibido graças ao [Leaflet](https://leafletjs.com/). Para criar sua própria visualização, acesse [geojson.io](https://geojson.io/).
 
 ````markdown
 ```geojson
@@ -51,7 +51,7 @@ This is an example post with some [geojson](https://geojson.org/) code. The supp
 ```
 ````
 
-Which generates:
+O que gera:
 
 ```geojson
 {

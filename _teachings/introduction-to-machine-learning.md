@@ -1,113 +1,113 @@
 ---
 layout: course
-title: Introduction to Machine Learning
-description: This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.
-instructor: Prof. Example
+title: Introdução ao Aprendizado de Máquina
+description: Esta disciplina oferece uma introdução aos conceitos, algoritmos e aplicações do aprendizado de máquina. Os alunos aprenderão sobre aprendizado supervisionado e não supervisionado, avaliação de modelos e implementações práticas.
+instructor: Prof. Exemplo
 year: 2023
-term: Fall
-location: Main Campus, Room 301
-time: Tuesdays and Thursdays, 10:00-11:30 AM
+term: Outono
+location: Campus Principal, Sala 301
+time: Terças e quintas, 10h00-11h30
 course_id: intro-machine-learning
 schedule:
   - week: 1
-    date: Sept 5
-    topic: Course Introduction
-    description: Overview of machine learning, course structure, and expectations.
+    date: 5 set.
+    topic: Apresentação da Disciplina
+    description: Visão geral do aprendizado de máquina, estrutura da disciplina e expectativas.
     materials:
-      - name: Syllabus
+      - name: Ementa
         url: /assets/pdf/example_pdf.pdf
       - name: Slides
         url: /assets/pdf/example_pdf.pdf
 
   - week: 2
-    date: Sept 12
-    topic: Linear Regression
-    description: Introduction to linear regression, gradient descent, and model evaluation.
+    date: 12 set.
+    topic: Regressão Linear
+    description: Introdução à regressão linear, ao gradiente descendente e à avaliação de modelos.
     materials:
-      - name: Lecture Notes
+      - name: Notas de Aula
         url: /assets/pdf/example_pdf.pdf
-      - name: Assignment 1
+      - name: Trabalho 1
         url: /assets/pdf/example_pdf.pdf
 
   - week: 3
-    date: Sept 19
-    topic: Classification
-    description: Logistic regression, decision boundaries, and multi-class classification.
+    date: 19 set.
+    topic: Classificação
+    description: Regressão logística, fronteiras de decisão e classificação multiclasse.
     materials:
-      - name: Lecture Notes
+      - name: Notas de Aula
         url: /assets/pdf/example_pdf.pdf
-      - name: Coding Lab
+      - name: Laboratório de Programação
         url: https://github.com/
 
   - week: 4
-    date: Sept 26
-    topic: Decision Trees and Random Forests
-    description: Tree-based methods, ensemble learning, and feature importance.
+    date: 26 set.
+    topic: Árvores de Decisão e Florestas Aleatórias
+    description: Métodos baseados em árvores, aprendizado por ensemble e importância de atributos.
     materials:
-      - name: Lecture Notes
+      - name: Notas de Aula
         url: /assets/pdf/example_pdf.pdf
-      - name: Assignment 2
+      - name: Trabalho 2
         url: /assets/pdf/example_pdf.pdf
 
   - week: 5
-    date: Oct 3
-    topic: Support Vector Machines
-    description: Margin maximization, kernel methods, and support vectors.
+    date: 3 out.
+    topic: Máquinas de Vetores de Suporte
+    description: Maximização de margem, métodos de kernel e vetores de suporte.
     materials:
-      - name: Lecture Notes
+      - name: Notas de Aula
         url: /assets/pdf/example_pdf.pdf
-      - name: Review Materials
+      - name: Material de Revisão
         url: /assets/pdf/example_pdf.pdf
 
   - week: 6
-    date: Oct 10
-    topic: Midterm Exam
-    description: Covers weeks 1-5.
+    date: 10 out.
+    topic: Prova Parcial
+    description: Abrange as semanas 1 a 5.
 
   - week: 7
-    date: Oct 17
-    topic: Neural Networks Fundamentals
-    description: Perceptrons, multilayer networks, and backpropagation.
+    date: 17 out.
+    topic: Fundamentos de Redes Neurais
+    description: Perceptrons, redes multicamadas e retropropagação.
     materials:
-      - name: Lecture Notes
+      - name: Notas de Aula
         url: /assets/pdf/example_pdf.pdf
-      - name: Assignment 3
+      - name: Trabalho 3
         url: /assets/pdf/example_pdf.pdf
 
   - week: 8
-    date: Oct 24
-    topic: Deep Learning
-    description: Convolutional neural networks, recurrent neural networks, and applications.
+    date: 24 out.
+    topic: Aprendizado Profundo
+    description: Redes neurais convolucionais, redes neurais recorrentes e aplicações.
     materials:
-      - name: Lecture Notes
+      - name: Notas de Aula
         url: /assets/pdf/example_pdf.pdf
-      - name: Coding Lab
+      - name: Laboratório de Programação
         url: https://github.com/
 ---
 
-## Course Overview
+## Visão Geral da Disciplina
 
-This introductory course on machine learning covers fundamental concepts and algorithms in the field. By the end of this course, students will be able to:
+Esta disciplina introdutória de aprendizado de máquina aborda conceitos e algoritmos fundamentais da área. Ao final da disciplina, os alunos serão capazes de:
 
-- Understand key machine learning paradigms and concepts
-- Implement basic machine learning algorithms
-- Evaluate and compare model performance
-- Apply machine learning techniques to real-world problems
+- Compreender os principais paradigmas e conceitos do aprendizado de máquina
+- Implementar algoritmos básicos de aprendizado de máquina
+- Avaliar e comparar o desempenho de modelos
+- Aplicar técnicas de aprendizado de máquina a problemas do mundo real
 
-## Prerequisites
+## Pré-requisitos
 
-- Basic knowledge of linear algebra and calculus
-- Programming experience in Python
-- Probability and statistics fundamentals
+- Conhecimentos básicos de álgebra linear e cálculo
+- Experiência de programação em Python
+- Fundamentos de probabilidade e estatística
 
-## Textbooks
+## Bibliografia
 
-- Primary: "Machine Learning: A Probabilistic Perspective" by Kevin Murphy
-- Reference: "Pattern Recognition and Machine Learning" by Christopher Bishop
+- Principal: "Machine Learning: A Probabilistic Perspective", de Kevin Murphy
+- Referência: "Pattern Recognition and Machine Learning", de Christopher Bishop
 
-## Grading
+## Avaliação
 
-- Assignments: 40%
-- Midterm Exam: 20%
-- Final Project: 30%
-- Participation: 10%
+- Trabalhos: 40%
+- Prova Parcial: 20%
+- Projeto Final: 30%
+- Participação: 10%

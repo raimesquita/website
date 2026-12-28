@@ -7,15 +7,15 @@ first_name: Rai
 middle_name:
 last_name: Almeida Mesquita
 contact_note: >
-  You can even add a little note about which of these is the best way to reach you.
+  Você pode até acrescentar uma breve nota sobre a melhor forma de entrar em contato.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Um tema simples e minimalista para acadêmicos. Baseado no design do [*folio](https://github.com/bogoli/-folio).
 footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
+  Desenvolvido com <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> e o tema <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
+  Hospedado no <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+  Fotos do <a href="https://unsplash.com" target="_blank">Unsplash</a>.
 keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
-lang: pt # the language of your site (for example: en, fr, cn, ru, etc.)
+lang: pt-br # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
@@ -137,13 +137,14 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: al-folio # blog_name will be displayed in your blog page
-blog_description: a simple whitespace theme for academics
+blog_description: um tema simples e minimalista para acadêmicos
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
 # Pagination
 pagination:
   enabled: true
+  title: ":title - página :num"
 
 related_blog_posts:
   enabled: true
@@ -176,13 +177,13 @@ disqus_shortname: al-folio # put your disqus shortname
 external_sources:
   - name: medium.com
     rss_url: https://medium.com/@al-folio/feed
-    categories: [external-posts]
+    categories: [posts-externos]
     tags: [medium]
   - name: Google Blog
     posts:
       - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
         published_date: 2024-05-14
-    categories: [external-posts]
+    categories: [posts-externos]
     tags: [google]
 
 # -----------------------------------------------------------------------------
@@ -348,8 +349,8 @@ jekyll-archives:
   books:
     enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
 
-display_tags: ["formatting", "images", "links", "math", "code", "blockquotes"] # these tags will be displayed on the front page of your blog
-display_categories: ["external-services"] # these categories will be displayed on the front page of your blog
+display_tags: ["formatação", "imagens", "links", "matemática", "código", "citações"] # these tags will be displayed on the front page of your blog
+display_categories: ["serviços-externos"] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar
@@ -360,7 +361,7 @@ scholar:
   first_name: [Albert, A.]
 
   style: apa
-  locale: en
+  locale: pt-BR
 
   source: /_bibliography/
   bibliography: papers.bib
@@ -374,7 +375,7 @@ scholar:
   join_strings: true
 
   details_dir: bibliography
-  details_link: Details
+  details_link: Detalhes
 
   query: "@*"
   group_by: year

@@ -1,45 +1,45 @@
 ---
 layout: post
-title: a post with table of contents
+title: um post com sumário
 date: 2023-03-20 11:59:00-0400
-description: an example of a blog post with table of contents
-tags: formatting toc
-categories: sample-posts
+description: um exemplo de post do blog com sumário
+tags: formatação sumário
+categories: exemplos
 giscus_comments: true
 related_posts: false
 toc:
   beginning: true
 ---
 
-This post shows how to add a table of contents in the beginning of the post.
+Este post mostra como adicionar um sumário no início do post.
 
-## Adding a Table of Contents
+## Como adicionar um sumário
 
-To add a table of contents to a post, simply add
+Para adicionar um sumário a um post, basta adicionar
 
 ```yml
 toc:
   beginning: true
 ```
 
-to the front matter of the post. The table of contents will be automatically generated from the headings in the post.
+ao front matter do post. O sumário será gerado automaticamente a partir dos títulos do post.
 
-### Example of Sub-Heading 1
+### Exemplo de subtítulo 1
 
-Jean shorts raw denim Vice normcore, art party High Life PBR skateboard stumptown vinyl kitsch. Four loko meh 8-bit, tousled banh mi tilde forage Schlitz dreamcatcher twee 3 wolf moon. Chambray asymmetrical paleo salvia, sartorial umami four loko master cleanse drinking vinegar brunch. <a href="https://www.pinterest.com">Pinterest</a> DIY authentic Schlitz, hoodie Intelligentsia butcher trust fund brunch shabby chic Kickstarter forage flexitarian. Direct trade <a href="https://en.wikipedia.org/wiki/Cold-pressed_juice">cold-pressed</a> meggings stumptown plaid, pop-up taxidermy. Hoodie XOXO fingerstache scenester Echo Park. Plaid ugh Wes Anderson, freegan pug selvage fanny pack leggings pickled food truck DIY irony Banksy.
+Bermuda jeans, camiseta listrada e disco de vinil na mochila, a turma se encontra na feira de arte do bairro. Café coado, pão de fermentação natural, plantas na janela e uma máquina de escrever antiga no canto. No <a href="https://www.pinterest.com">Pinterest</a>, ideias de faça você mesmo, bicicletas restauradas e cartazes em serigrafia. Suco <a href="https://en.wikipedia.org/wiki/Cold-pressed_juice">prensado a frio</a>, tatuagem de âncora, camisa xadrez e comida de rua vegetariana. Tudo artesanal, tudo de pequenos produtores, com uma boa dose de ironia e trilha sonora independente.
 
-### Example of another Sub-Heading 1
+### Exemplo de outro subtítulo 1
 
-Jean shorts raw denim Vice normcore, art party High Life PBR skateboard stumptown vinyl kitsch. Four loko meh 8-bit, tousled banh mi tilde forage Schlitz dreamcatcher twee 3 wolf moon. Chambray asymmetrical paleo salvia, sartorial umami four loko master cleanse drinking vinegar brunch. <a href="https://www.pinterest.com">Pinterest</a> DIY authentic Schlitz, hoodie Intelligentsia butcher trust fund brunch shabby chic Kickstarter forage flexitarian. Direct trade <a href="https://en.wikipedia.org/wiki/Cold-pressed_juice">cold-pressed</a> meggings stumptown plaid, pop-up taxidermy. Hoodie XOXO fingerstache scenester Echo Park. Plaid ugh Wes Anderson, freegan pug selvage fanny pack leggings pickled food truck DIY irony Banksy.
+Bermuda jeans, camiseta listrada e disco de vinil na mochila, a turma se encontra na feira de arte do bairro. Café coado, pão de fermentação natural, plantas na janela e uma máquina de escrever antiga no canto. No <a href="https://www.pinterest.com">Pinterest</a>, ideias de faça você mesmo, bicicletas restauradas e cartazes em serigrafia. Suco <a href="https://en.wikipedia.org/wiki/Cold-pressed_juice">prensado a frio</a>, tatuagem de âncora, camisa xadrez e comida de rua vegetariana. Tudo artesanal, tudo de pequenos produtores, com uma boa dose de ironia e trilha sonora independente.
 
-## Table of Contents Options
+## Opções do sumário
 
-If you want to learn more about how to customize the table of contents, you can check the [jekyll-toc](https://github.com/toshimaru/jekyll-toc) repository.
+Se quiser saber mais sobre como personalizar o sumário, consulte o repositório do [jekyll-toc](https://github.com/toshimaru/jekyll-toc).
 
-### Example of Sub-Heading 2
+### Exemplo de subtítulo 2
 
-Jean shorts raw denim Vice normcore, art party High Life PBR skateboard stumptown vinyl kitsch. Four loko meh 8-bit, tousled banh mi tilde forage Schlitz dreamcatcher twee 3 wolf moon. Chambray asymmetrical paleo salvia, sartorial umami four loko master cleanse drinking vinegar brunch. <a href="https://www.pinterest.com">Pinterest</a> DIY authentic Schlitz, hoodie Intelligentsia butcher trust fund brunch shabby chic Kickstarter forage flexitarian. Direct trade <a href="https://en.wikipedia.org/wiki/Cold-pressed_juice">cold-pressed</a> meggings stumptown plaid, pop-up taxidermy. Hoodie XOXO fingerstache scenester Echo Park. Plaid ugh Wes Anderson, freegan pug selvage fanny pack leggings pickled food truck DIY irony Banksy.
+Bermuda jeans, camiseta listrada e disco de vinil na mochila, a turma se encontra na feira de arte do bairro. Café coado, pão de fermentação natural, plantas na janela e uma máquina de escrever antiga no canto. No <a href="https://www.pinterest.com">Pinterest</a>, ideias de faça você mesmo, bicicletas restauradas e cartazes em serigrafia. Suco <a href="https://en.wikipedia.org/wiki/Cold-pressed_juice">prensado a frio</a>, tatuagem de âncora, camisa xadrez e comida de rua vegetariana. Tudo artesanal, tudo de pequenos produtores, com uma boa dose de ironia e trilha sonora independente.
 
-### Example of another Sub-Heading 2
+### Exemplo de outro subtítulo 2
 
-Jean shorts raw denim Vice normcore, art party High Life PBR skateboard stumptown vinyl kitsch. Four loko meh 8-bit, tousled banh mi tilde forage Schlitz dreamcatcher twee 3 wolf moon. Chambray asymmetrical paleo salvia, sartorial umami four loko master cleanse drinking vinegar brunch. <a href="https://www.pinterest.com">Pinterest</a> DIY authentic Schlitz, hoodie Intelligentsia butcher trust fund brunch shabby chic Kickstarter forage flexitarian. Direct trade <a href="https://en.wikipedia.org/wiki/Cold-pressed_juice">cold-pressed</a> meggings stumptown plaid, pop-up taxidermy. Hoodie XOXO fingerstache scenester Echo Park. Plaid ugh Wes Anderson, freegan pug selvage fanny pack leggings pickled food truck DIY irony Banksy.
+Bermuda jeans, camiseta listrada e disco de vinil na mochila, a turma se encontra na feira de arte do bairro. Café coado, pão de fermentação natural, plantas na janela e uma máquina de escrever antiga no canto. No <a href="https://www.pinterest.com">Pinterest</a>, ideias de faça você mesmo, bicicletas restauradas e cartazes em serigrafia. Suco <a href="https://en.wikipedia.org/wiki/Cold-pressed_juice">prensado a frio</a>, tatuagem de âncora, camisa xadrez e comida de rua vegetariana. Tudo artesanal, tudo de pequenos produtores, com uma boa dose de ironia e trilha sonora independente.

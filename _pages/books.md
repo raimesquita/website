@@ -1,13 +1,13 @@
 ---
 layout: book-shelf
-title: bookshelf
+title: estante
 permalink: /books/
 nav: false
 collection: books
 ---
 
-> What an astonishing thing a book is. It's a flat object made from a tree with flexible parts on which are imprinted lots of funny dark squiggles. But one glance at it and you're inside the mind of another person, maybe somebody dead for thousands of years. Across the millennia, an author is speaking clearly and silently inside your head, directly to you. Writing is perhaps the greatest of human inventions, binding together people who never knew each other, citizens of distant epochs. Books break the shackles of time. A book is proof that humans are capable of working magic.
+> Que coisa espantosa é um livro. É um objeto achatado feito de uma árvore, com partes flexíveis nas quais estão impressos montes de rabiscos escuros e engraçados. Mas basta um olhar para ele e você está dentro da mente de outra pessoa, talvez alguém morto há milhares de anos. Através dos milênios, um autor fala com clareza e em silêncio dentro da sua cabeça, diretamente com você. A escrita é talvez a maior das invenções humanas, unindo pessoas que nunca se conheceram, cidadãos de épocas distantes. Os livros rompem os grilhões do tempo. Um livro é a prova de que os seres humanos são capazes de fazer mágica.
 >
-> -- Carl Sagan, Cosmos, Part 11: The Persistence of Memory (1980)
+> -- Carl Sagan, Cosmos, Parte 11: A Persistência da Memória (1980)
 
-## Books that I am reading, have read, or will read
+## Livros que estou lendo, já li ou vou ler

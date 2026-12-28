@@ -1,11 +1,11 @@
 ---
 layout: page
-title: projects
+title: projetos
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Uma coleção crescente dos seus projetos interessantes.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
+display_categories: [trabalho, lazer]
 horizontal: false
 ---
 

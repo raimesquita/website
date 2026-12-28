@@ -3,37 +3,37 @@ layout: page
 title: plugins
 permalink: /plugins/
 nav: false
-description: featured and bundled plugin ecosystem catalog for al-folio v1.x
+description: catálogo do ecossistema de plugins em destaque e incluídos no al-folio v1.x
 ---
 
-`al-folio` `v1.x` is a starter with plugin-owned runtime features.
-This page lists plugins recognized in the ecosystem catalog (`_data/featured_plugins.yml`).
+O `al-folio` `v1.x` é um projeto inicial cujos recursos de execução pertencem a plugins.
+Esta página lista os plugins reconhecidos no catálogo do ecossistema (`_data/featured_plugins.yml`).
 
-## Naming convention
+## Convenção de nomes
 
-- Theme-coupled plugins:
-  - repo: `al-folio-<feature>`
-  - gem/plugin id: `al_folio_<feature>`
-- Reusable plugins:
-  - repo: `al-<feature>` or neutral name
-  - gem/plugin id aligned with plugin namespace
+- Plugins acoplados ao tema:
+  - repositório: `al-folio-<recurso>`
+  - id da gem/do plugin: `al_folio_<recurso>`
+- Plugins reutilizáveis:
+  - repositório: `al-<recurso>` ou nome neutro
+  - id da gem/do plugin alinhado ao namespace do plugin
 
-Third-party non-`al-*` plugins are also eligible for featuring.
+Plugins de terceiros que não sejam `al-*` também podem ser destacados.
 
-## Bundled plugins
+## Plugins incluídos
 
 {% assign bundled_plugins = site.data.featured_plugins | where: "status", "bundled" %}
 
 <table>
   <thead>
     <tr>
-      <th>Name</th>
+      <th>Nome</th>
       <th>Gem</th>
-      <th>Plugin ID</th>
-      <th>Compatibility</th>
-      <th>Owner</th>
-      <th>Demo</th>
-      <th>Notes</th>
+      <th>ID do plugin</th>
+      <th>Compatibilidade</th>
+      <th>Responsável</th>
+      <th>Demonstração</th>
+      <th>Observações</th>
     </tr>
   </thead>
   <tbody>
@@ -51,24 +51,24 @@ Third-party non-`al-*` plugins are also eligible for featuring.
   </tbody>
 </table>
 
-## Featured-only plugins
+## Plugins somente em destaque
 
 {% assign featured_only_plugins = site.data.featured_plugins | where: "status", "featured" %}
 {% if featured_only_plugins.size == 0 %}
-There are no featured-only entries yet.
-Open a **Plugin Feature Proposal** issue if you want your plugin considered.
+Ainda não há plugins somente em destaque.
+Abra uma issue do tipo **Plugin Feature Proposal** se quiser que seu plugin seja considerado.
 {% else %}
 
 <table>
   <thead>
     <tr>
-      <th>Name</th>
+      <th>Nome</th>
       <th>Gem</th>
-      <th>Plugin ID</th>
-      <th>Compatibility</th>
-      <th>Owner</th>
-      <th>Demo</th>
-      <th>Notes</th>
+      <th>ID do plugin</th>
+      <th>Compatibilidade</th>
+      <th>Responsável</th>
+      <th>Demonstração</th>
+      <th>Observações</th>
     </tr>
   </thead>
   <tbody>
@@ -87,11 +87,11 @@ Open a **Plugin Feature Proposal** issue if you want your plugin considered.
 </table>
 {% endif %}
 
-## Proposing a plugin for featuring
+## Como propor um plugin para destaque
 
-1. Open a **Plugin Feature Proposal** issue in this repo.
-2. Provide plugin metadata (repo URL, gem name, plugin id, compatibility, demo path, maintainer contact).
-3. Open a PR updating `_data/featured_plugins.yml`.
-4. If requesting default starter bundling, include `Gemfile` and `_config.yml` wiring updates in the same PR.
+1. Abra uma issue do tipo **Plugin Feature Proposal** neste repositório.
+2. Forneça os metadados do plugin (URL do repositório, nome da gem, id do plugin, compatibilidade, caminho da demonstração, contato do mantenedor).
+3. Abra um PR atualizando `_data/featured_plugins.yml`.
+4. Se quiser que o plugin venha incluído por padrão, inclua no mesmo PR as alterações em `Gemfile` e `_config.yml`.
 
-Featuring and bundling are separate maintainer decisions.
+Destacar e incluir um plugin são decisões separadas dos mantenedores.

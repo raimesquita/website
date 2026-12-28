@@ -1,5 +1,5 @@
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Escreva sua biografia aqui. Conte ao mundo sobre você. Coloque um link para o seu [subreddit](https://www.reddit.com) favorito. Você também pode incluir uma foto. O código já está pronto: basta dar à sua foto o nome `prof_pic.jpg` e colocá-la na pasta `img/`.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Coloque seu endereço, caixa postal ou outras informações logo abaixo da foto. Você também pode desativar qualquer um desses elementos editando a propriedade `profile` no cabeçalho YAML do arquivo `_pages/about.md`. Edite `_bibliography/papers.bib` e o Jekyll gerará sua [página de publicações](/al-folio/publications/) automaticamente.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Inclua também links para suas redes sociais. Este tema está configurado para usar os [ícones do Font Awesome](https://fontawesome.com/) e os [Academicons](https://jpswalsh.github.io/academicons/), como os que aparecem abaixo. Adicione seu Facebook, Twitter, LinkedIn, Google Scholar ou simplesmente desative todos eles.

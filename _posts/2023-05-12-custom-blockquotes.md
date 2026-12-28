@@ -1,17 +1,17 @@
 ---
 layout: post
-title: a post with custom blockquotes
+title: um post com blocos de citação personalizados
 date: 2023-05-12 15:53:00-0400
-description: an example of a blog post with custom blockquotes
-tags: formatting blockquotes
-categories: sample-posts
+description: um exemplo de post do blog com blocos de citação personalizados
+tags: formatação citações
+categories: exemplos
 giscus_comments: true
 related_posts: true
 ---
 
-This post shows how to add custom styles for blockquotes. Based on [jekyll-gitbook](https://github.com/sighingnow/jekyll-gitbook) implementation.
+Este post mostra como adicionar estilos personalizados aos blocos de citação. Baseado na implementação do [jekyll-gitbook](https://github.com/sighingnow/jekyll-gitbook).
 
-We decided to support the same custom blockquotes as in [jekyll-gitbook](https://sighingnow.github.io/jekyll-gitbook/jekyll/2022-06-30-tips_warnings_dangers.html), which are also found in a lot of other sites' styles. The styles definitions can be found on the [\_sass/\_typograms.scss](https://github.com/al-org-dev/al-folio-core/blob/main/_sass/_typograms.scss) file, more specifically:
+Decidimos oferecer os mesmos blocos de citação personalizados do [jekyll-gitbook](https://sighingnow.github.io/jekyll-gitbook/jekyll/2022-06-30-tips_warnings_dangers.html), que também aparecem nos estilos de muitos outros sites. As definições dos estilos estão no arquivo [\_sass/\_typograms.scss](https://github.com/al-org-dev/al-folio-core/blob/main/_sass/_typograms.scss), mais especificamente:
 
 ```scss
 /* Tips, warnings, and dangers */
@@ -72,60 +72,60 @@ We decided to support the same custom blockquotes as in [jekyll-gitbook](https:/
 }
 ```
 
-A regular blockquote can be used as following:
+Um bloco de citação comum pode ser usado assim:
 
 ```markdown
-> This is a regular blockquote
-> and it can be used as usual
+> Este é um bloco de citação comum
+> e pode ser usado normalmente
 ```
 
-> This is a regular blockquote
-> and it can be used as usual
+> Este é um bloco de citação comum
+> e pode ser usado normalmente
 
-These custom styles can be used by adding the specific class to the blockquote, as follows:
+Esses estilos personalizados podem ser usados adicionando a classe específica ao bloco de citação, assim:
 
 <!-- prettier-ignore-start -->
 
 ```markdown
-> ##### TIP
+> ##### DICA
 >
-> A tip can be used when you want to give advice
-> related to a certain content.
+> Uma dica pode ser usada quando você quer dar um conselho
+> relacionado a determinado conteúdo.
 {: .block-tip }
 ```
 
-> ##### TIP
+> ##### DICA
 >
-> A tip can be used when you want to give advice
-> related to a certain content.
+> Uma dica pode ser usada quando você quer dar um conselho
+> relacionado a determinado conteúdo.
 {: .block-tip }
 
 ```markdown
-> ##### WARNING
+> ##### AVISO
 >
-> This is a warning, and thus should
-> be used when you want to warn the user
+> Isto é um aviso e, portanto, deve
+> ser usado quando você quer alertar o usuário
 {: .block-warning }
 ```
 
-> ##### WARNING
+> ##### AVISO
 >
-> This is a warning, and thus should
-> be used when you want to warn the user
+> Isto é um aviso e, portanto, deve
+> ser usado quando você quer alertar o usuário
 {: .block-warning }
 
 ```markdown
-> ##### DANGER
+> ##### PERIGO
 >
-> This is a danger zone, and thus should
-> be used carefully
+> Esta é uma zona de perigo e, portanto, deve
+> ser usada com cuidado
 {: .block-danger }
 ```
 
-> ##### DANGER
+> ##### PERIGO
 >
-> This is a danger zone, and thus should
-> be used carefully
+> Esta é uma zona de perigo e, portanto, deve
+> ser usada com cuidado
 {: .block-danger }
 
 <!-- prettier-ignore-end -->

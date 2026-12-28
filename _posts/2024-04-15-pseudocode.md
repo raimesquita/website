@@ -1,18 +1,18 @@
 ---
 layout: post
-title: a post with pseudo code
+title: um post com pseudocódigo
 date: 2024-04-15 00:01:00
-description: this is what included pseudo code could look like
-tags: formatting code
-categories: sample-posts
+description: é assim que pseudocódigo incluído pode ficar
+tags: formatação código
+categories: exemplos
 pseudocode: true
 ---
 
-This is an example post with some pseudo code rendered by [pseudocode](https://github.com/SaswatPadhi/pseudocode.js). The example presented here is the same as the one in the [pseudocode.js](https://saswat.padhi.me/pseudocode.js/) documentation, with only one simple but important change: everytime you would use `$`, you should use `$$` instead. Also, note that the `pseudocode` key in the front matter is set to `true` to enable the rendering of pseudo code. As an example, using this code:
+Este é um post de exemplo com pseudocódigo renderizado pelo [pseudocode](https://github.com/SaswatPadhi/pseudocode.js). O exemplo apresentado aqui é o mesmo da documentação do [pseudocode.js](https://saswat.padhi.me/pseudocode.js/), com apenas uma mudança simples, mas importante: sempre que você usaria `$`, deve usar `$$`. Observe também que a chave `pseudocode` no front matter está definida como `true` para ativar a renderização de pseudocódigo. Por exemplo, usando este código:
 
 ````markdown
 ```pseudocode
-% This quicksort algorithm is extracted from Chapter 7, Introduction to Algorithms (3rd edition)
+% Este algoritmo quicksort foi extraído do Capítulo 7 de Introduction to Algorithms (3ª edição)
 \begin{algorithm}
 \caption{Quicksort}
 \begin{algorithmic}
@@ -29,10 +29,10 @@ This is an example post with some pseudo code rendered by [pseudocode](https://g
     \FOR{$$j = p$$ \TO $$r - 1$$}
         \IF{$$A[j] < x$$}
             \STATE $$i = i + 1$$
-            \STATE exchange
-            $$A[i]$$ with $$A[j]$$
+            \STATE trocar
+            $$A[i]$$ com $$A[j]$$
         \ENDIF
-        \STATE exchange $$A[i]$$ with $$A[r]$$
+        \STATE trocar $$A[i]$$ com $$A[r]$$
     \ENDFOR
 \ENDPROCEDURE
 \end{algorithmic}
@@ -40,10 +40,10 @@ This is an example post with some pseudo code rendered by [pseudocode](https://g
 ```
 ````
 
-Generates:
+O que gera:
 
 ```pseudocode
-% This quicksort algorithm is extracted from Chapter 7, Introduction to Algorithms (3rd edition)
+% Este algoritmo quicksort foi extraído do Capítulo 7 de Introduction to Algorithms (3ª edição)
 \begin{algorithm}
 \caption{Quicksort}
 \begin{algorithmic}
@@ -60,10 +60,10 @@ Generates:
     \FOR{$$j = p$$ \TO $$r - 1$$}
         \IF{$$A[j] < x$$}
             \STATE $$i = i + 1$$
-            \STATE exchange
-            $$A[i]$$ with $$A[j]$$
+            \STATE trocar
+            $$A[i]$$ com $$A[j]$$
         \ENDIF
-        \STATE exchange $$A[i]$$ with $$A[r]$$
+        \STATE trocar $$A[i]$$ com $$A[r]$$
     \ENDFOR
 \ENDPROCEDURE
 \end{algorithmic}

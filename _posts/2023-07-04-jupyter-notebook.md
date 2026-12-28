@@ -1,15 +1,15 @@
 ---
 layout: post
-title: a post with jupyter notebook
+title: um post com jupyter notebook
 date: 2023-07-04 08:57:00-0400
-description: an example of a blog post with jupyter notebook
-tags: formatting jupyter
-categories: sample-posts
+description: um exemplo de post do blog com jupyter notebook
+tags: formatação jupyter
+categories: exemplos
 giscus_comments: true
 related_posts: false
 ---
 
-To include a jupyter notebook in a post, you can use the following code:
+Para incluir um jupyter notebook em um post, você pode usar o seguinte código:
 
 {% raw %}
 
@@ -20,16 +20,16 @@ To include a jupyter notebook in a post, you can use the following code:
 {% if notebook_exists == 'true' %}
   {% jupyter_notebook jupyter_path %}
 {% else %}
-  <p>Sorry, the notebook you are looking for does not exist.</p>
+  <p>Desculpe, o notebook que você procura não existe.</p>
 {% endif %}
 {:/nomarkdown}
 ```
 
 {% endraw %}
 
-Let's break it down: this is possible thanks to [Jekyll Jupyter Notebook plugin](https://github.com/red-data-tools/jekyll-jupyter-notebook) that allows you to embed jupyter notebooks in your posts. It basically calls [`jupyter nbconvert --to html`](https://nbconvert.readthedocs.io/en/latest/usage.html#convert-html) to convert the notebook to an html page and then includes it in the post. Since [Kramdown](https://jekyllrb.com/docs/configuration/markdown/) is the default Markdown renderer for Jekyll, we need to surround the call to the plugin with the [::nomarkdown](https://kramdown.gettalong.org/syntax.html#extensions) tag so that it stops processing this part with Kramdown and outputs the content as-is.
+Vamos por partes: isso é possível graças ao [plugin Jekyll Jupyter Notebook](https://github.com/red-data-tools/jekyll-jupyter-notebook), que permite incorporar jupyter notebooks aos seus posts. Basicamente, ele chama [`jupyter nbconvert --to html`](https://nbconvert.readthedocs.io/en/latest/usage.html#convert-html) para converter o notebook em uma página html e depois a inclui no post. Como o [Kramdown](https://jekyllrb.com/docs/configuration/markdown/) é o renderizador de Markdown padrão do Jekyll, precisamos envolver a chamada do plugin com a tag [::nomarkdown](https://kramdown.gettalong.org/syntax.html#extensions) para que o Kramdown não processe essa parte e mantenha o conteúdo como está.
 
-The plugin takes as input the path to the notebook, but it assumes the file exists. If you want to check if the file exists before calling the plugin, you can use the `file_exists` filter. This avoids getting a 404 error from the plugin and ending up displaying the main page inside of it instead. If the file does not exist, you can output a message to the user. The code displayed above outputs the following:
+O plugin recebe como entrada o caminho do notebook, mas supõe que o arquivo existe. Se quiser verificar se o arquivo existe antes de chamar o plugin, use o filtro `file_exists`. Isso evita que o plugin receba um erro 404 e acabe exibindo a página principal dentro dele. Se o arquivo não existir, você pode mostrar uma mensagem ao usuário. O código acima gera o seguinte:
 
 {::nomarkdown}
 {% assign jupyter_path = "assets/jupyter/blog.ipynb" | relative_url %}
@@ -38,8 +38,8 @@ The plugin takes as input the path to the notebook, but it assumes the file exis
 {% jupyter_notebook jupyter_path %}
 {% else %}
 
-<p>Sorry, the notebook you are looking for does not exist.</p>
+<p>Desculpe, o notebook que você procura não existe.</p>
 {% endif %}
 {:/nomarkdown}
 
-Note that the jupyter notebook supports both light and dark themes.
+Observe que o jupyter notebook é compatível com os temas claro e escuro.
