@@ -6,7 +6,7 @@ subtitle: Médico. Salvador, Bahia.
 
 profile:
   align: right
-  image: # coloque a foto em assets/img/ e escreva o nome do arquivo aqui
+  image: rai_mesquita.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p></p>

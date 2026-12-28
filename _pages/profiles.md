@@ -3,7 +3,7 @@ layout: profiles
 permalink: /people/
 title: pessoas
 description: membros do laboratório ou grupo
-nav: true
+nav: false
 nav_order: 7
 
 profiles:

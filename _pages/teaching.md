@@ -3,7 +3,7 @@ layout: page
 permalink: /teaching/
 title: ensino
 description: Materiais, cronogramas e recursos das disciplinas ministradas.
-nav: true
+nav: false
 nav_order: 6
 calendar: true
 ---

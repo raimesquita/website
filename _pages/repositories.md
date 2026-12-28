@@ -3,7 +3,7 @@ layout: page
 permalink: /repositories/
 title: repositórios
 description: Edite o arquivo `_data/repositories.yml` e altere as listas `github_users` e `github_repos` para incluir seu próprio perfil e seus repositórios do GitHub.
-nav: true
+nav: false
 nav_order: 4
 ---
 

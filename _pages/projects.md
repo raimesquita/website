@@ -3,7 +3,7 @@ layout: page
 title: projetos
 permalink: /projects/
 description: Uma coleção crescente dos seus projetos interessantes.
-nav: true
+nav: false
 nav_order: 3
 display_categories: [trabalho, lazer]
 horizontal: false
