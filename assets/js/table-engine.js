@@ -74,8 +74,8 @@ document.addEventListener("DOMContentLoaded", () => {
         const searchInput = document.createElement("input");
         searchInput.className = "af-table-search";
         searchInput.type = "search";
-        searchInput.placeholder = "Search table...";
-        searchInput.setAttribute("aria-label", "Search table rows");
+        searchInput.placeholder = "Buscar na tabela...";
+        searchInput.setAttribute("aria-label", "Buscar nas linhas da tabela");
         searchInput.addEventListener("input", () => {
           this.state.search = searchInput.value.trim().toLowerCase();
           this.state.page = 1;
@@ -96,7 +96,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const prevButton = document.createElement("button");
         prevButton.type = "button";
-        prevButton.textContent = "Prev";
+        prevButton.textContent = "Anterior";
         prevButton.addEventListener("click", () => {
           if (this.state.page > 1) {
             this.state.page -= 1;
@@ -108,7 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const nextButton = document.createElement("button");
         nextButton.type = "button";
-        nextButton.textContent = "Next";
+        nextButton.textContent = "Próxima";
         nextButton.addEventListener("click", () => {
           if (this.state.page < this.totalPages()) {
             this.state.page += 1;
@@ -280,7 +280,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const checkbox = document.createElement("input");
             checkbox.type = "checkbox";
             checkbox.checked = Boolean(row[column.field]);
-            checkbox.setAttribute("aria-label", "Select row");
+            checkbox.setAttribute("aria-label", "Selecionar linha");
             checkbox.addEventListener("change", () => {
               row[column.field] = checkbox.checked;
               tr.classList.toggle("af-row-selected", checkbox.checked);
@@ -310,7 +310,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       if (this.options.pagination && this.pageInfo && this.prevButton && this.nextButton) {
         const totalPages = this.totalPages();
-        this.pageInfo.textContent = `Page ${this.state.page} / ${totalPages}`;
+        this.pageInfo.textContent = `Página ${this.state.page} / ${totalPages}`;
         this.prevButton.disabled = this.state.page <= 1;
         this.nextButton.disabled = this.state.page >= totalPages;
       }

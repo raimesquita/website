@@ -15,7 +15,7 @@ codeBlocks.forEach(function (codeBlock) {
     var copyButton = document.createElement("button");
     copyButton.className = "copy";
     copyButton.type = "button";
-    copyButton.ariaLabel = "Copy code to clipboard";
+    copyButton.ariaLabel = "Copiar código para a área de transferência";
     copyButton.innerText = "Copy";
     copyButton.innerHTML = '<i class="fa-solid fa-clipboard"></i>';
 

@@ -8,7 +8,7 @@ function toggleCalendar() {
 
   const isHidden = el.style.display === "none";
   el.style.display = isHidden ? "block" : "none";
-  btn.innerText = isHidden ? "Hide Calendar" : "Show Calendar";
+  btn.innerText = isHidden ? "Ocultar calendário" : "Mostrar calendário";
   btn.setAttribute("aria-pressed", isHidden ? "true" : "false");
   btn.classList.toggle("is-open", isHidden);
 
